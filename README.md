@@ -1,0 +1,1 @@
+This is a very basic replica of Geometry Dash with its own customziation and geometry-dash like features. It contains multiple levels, a progression system, and allows for users to experience a fun platformer game.
