@@ -632,11 +632,11 @@ def customization_onKeyPress(app, key):
 #########################
 def loadGameSongs():
     return {
-            'Stereo Madness': "https://drive.google.com/file/d/10ivqOQTKTFJ26KW2tK_sJSB4KrmGAFoJ/view?usp=sharing",
-            'Diddy Blud': "https://drive.google.com/file/d/1jEIQPyNozsspC2aVx3EZIyv-3dxpJJh2/view?usp=share_link",
-            '67': "https://drive.google.com/file/d/1mEIFNjGpivZVE_Z9bcOagvlF1_Re0Dua/view?usp=sharing",
-            'Menu Theme': "https://drive.google.com/file/d/1w0k91CG09DyNl-ewhi_9g4bBCSnaSQZM/view?usp=share_link",
-            "Crash": "https://drive.google.com/file/d/1CCL70AvBi8mpxjwmMPHvp-_zD1tQlkxk/view?usp=share_link"
+            'Stereo Madness': "https://drive.google.com/uc?export=download&id=10ivqOQTKTFJ26KW2tK_sJSB4KrmGAFoJ",
+            'Diddy Blud': "https://drive.google.com/uc?export=download&id=1jEIQPyNozsspC2aVx3EZIyv-3dxpJJh2",
+            '67': "https://drive.google.com/uc?export=download&id=1mEIFNjGpivZVE_Z9bcOagvlF1_Re0Dua",
+            'Menu Theme': "https://drive.google.com/uc?export=download&id=1w0k91CG09DyNl-ewhi_9g4bBCSnaSQZM",
+            "Crash": "https://drive.google.com/uc?export=download&id=1CCL70AvBi8mpxjwmMPHvp-_zD1tQlkxk"
            }
 
 def loadCubeIcons():
